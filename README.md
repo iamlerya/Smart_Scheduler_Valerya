@@ -11,7 +11,7 @@ COMP4017 — Análisis de Algoritmos · Proyecto final · 10 de Diciembre de 202
 
 El programa recibe un conjunto de cursos, cada uno con varias secciones, y encuentra **todas** las
 combinaciones que permiten matricular exactamente una sección de cada curso sin conflictos de horario.
-Para cada ejecución muestra el total de horarios válidos, al menos cinco horarios (cuando existen) y las
+Para cada ejecución muestra el total de horarios válidos, al menos cinco horarios, cuando existen, y las
 estadísticas de la búsqueda: opciones intentadas, podas por conflicto y llamadas recursivas. Si no existe
 ningún horario válido, lo indica.
 
