@@ -1,0 +1,135 @@
+
+########## data/smart_scheduler_ejemplo.csv ##########
+==================================================
+SMART SCHEDULER
+==================================================
+File: data/smart_scheduler_ejemplo.csv
+Data: 5 courses, 15 sections
+  COMP3010: 3 sections
+  MATE3171: 3 sections
+  FISI3171: 3 sections
+  INGL3102: 3 sections
+  QUIM3131: 3 sections
+Possible complete combinations, no pruning: 243
+--------------------------------------------------
+Valid schedules: 52
+
+Schedule 1:  [verified: OK]
+  COMP3010-010   LW  08:00-09:15
+  MATE3171-020   MJ  10:30-11:45
+  FISI3171-020   LW  10:00-11:15
+  INGL3102-030   V   10:00-12:30
+  QUIM3131-010   LW  13:30-14:45
+
+Schedule 2:  [verified: OK]
+  COMP3010-010   LW  08:00-09:15
+  MATE3171-020   MJ  10:30-11:45
+  FISI3171-020   LW  10:00-11:15
+  INGL3102-030   V   10:00-12:30
+  QUIM3131-020   MJ  08:00-09:15
+
+Schedule 3:  [verified: OK]
+  COMP3010-010   LW  08:00-09:15
+  MATE3171-020   MJ  10:30-11:45
+  FISI3171-030   MJ  13:00-14:15
+  INGL3102-030   V   10:00-12:30
+  QUIM3131-010   LW  13:30-14:45
+
+Schedule 4:  [verified: OK]
+  COMP3010-010   LW  08:00-09:15
+  MATE3171-020   MJ  10:30-11:45
+  FISI3171-030   MJ  13:00-14:15
+  INGL3102-030   V   10:00-12:30
+  QUIM3131-020   MJ  08:00-09:15
+
+Schedule 5:  [verified: OK]
+  COMP3010-010   LW  08:00-09:15
+  MATE3171-030   LW  11:00-12:15
+  FISI3171-010   MJ  09:30-10:45
+  INGL3102-020   MJ  11:00-12:15
+  QUIM3131-010   LW  13:30-14:45
+
+(... 47 more schedules not shown)
+--------------------------------------------------
+Options attempted:     177
+Conflict prunes:       67
+Recursive calls:       111
+==================================================
+
+########## data/smart_scheduler_sin_solucion.csv ##########
+==================================================
+SMART SCHEDULER
+==================================================
+File: data/smart_scheduler_sin_solucion.csv
+Data: 2 courses, 2 sections
+  COMP3010: 1 sections
+  MATE3171: 1 sections
+Possible complete combinations, no pruning: 1
+--------------------------------------------------
+No valid schedule exists, every combination has a conflict.
+Valid schedules: 0
+--------------------------------------------------
+Options attempted:     2
+Conflict prunes:       1
+Recursive calls:       2
+==================================================
+
+########## data/caso3_consecutivos.csv ##########
+==================================================
+SMART SCHEDULER
+==================================================
+File: data/caso3_consecutivos.csv
+Data: 2 courses, 2 sections
+  CURSOA: 1 sections
+  CURSOB: 1 sections
+Possible complete combinations, no pruning: 1
+--------------------------------------------------
+Valid schedules: 1
+
+Schedule 1:  [verified: OK]
+  CURSOA-010     L   09:00-10:00
+  CURSOB-010     L   10:00-11:00
+--------------------------------------------------
+Options attempted:     2
+Conflict prunes:       0
+Recursive calls:       3
+==================================================
+
+########## data/caso4_dias_distintos.csv ##########
+==================================================
+SMART SCHEDULER
+==================================================
+File: data/caso4_dias_distintos.csv
+Data: 2 courses, 2 sections
+  CURSOA: 1 sections
+  CURSOB: 1 sections
+Possible complete combinations, no pruning: 1
+--------------------------------------------------
+Valid schedules: 1
+
+Schedule 1:  [verified: OK]
+  CURSOA-010     LW  09:00-10:00
+  CURSOB-010     MJ  09:00-10:00
+--------------------------------------------------
+Options attempted:     2
+Conflict prunes:       0
+Recursive calls:       3
+==================================================
+
+########## data/caso5_solapamiento.csv ##########
+==================================================
+SMART SCHEDULER
+==================================================
+File: data/caso5_solapamiento.csv
+Data: 2 courses, 2 sections
+  CURSOA: 1 sections
+  CURSOB: 1 sections
+Possible complete combinations, no pruning: 1
+--------------------------------------------------
+No valid schedule exists, every combination has a conflict.
+Valid schedules: 0
+--------------------------------------------------
+Options attempted:     2
+Conflict prunes:       1
+Recursive calls:       2
+==================================================
